@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nexus Agency | Premium Digital Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-blue {
+            filter: blur(80px);
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.2) 0%, rgba(37, 99, 235, 0) 70%);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #b4c5ff, #4cd6ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#c3c6d7",
+                        "secondary": "#d2bbff",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-tint": "#b4c5ff",
+                        "primary": "#b4c5ff",
+                        "on-background": "#e5e2e1",
+                        "surface-container-highest": "#353534",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#313030",
+                        "on-error": "#690005",
+                        "on-tertiary": "#003543",
+                        "secondary-fixed": "#eaddff",
+                        "surface-container": "#201f1f",
+                        "on-primary": "#002a78",
+                        "tertiary-container": "#007792",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "inverse-surface": "#e5e2e1",
+                        "on-tertiary-fixed-variant": "#004e60",
+                        "on-tertiary-fixed": "#001f28",
+                        "on-secondary-fixed": "#25005a",
+                        "primary-fixed": "#dbe1ff",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-container": "#dbf4ff",
+                        "surface-variant": "#353534",
+                        "inverse-primary": "#0053db",
+                        "surface-bright": "#3a3939",
+                        "primary-container": "#2563eb",
+                        "tertiary-fixed": "#b7eaff",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-secondary": "#3f008e",
+                        "on-primary-fixed": "#00174b",
+                        "on-primary-container": "#eeefff",
+                        "surface-container-high": "#2a2a2a",
+                        "surface": "#131313",
+                        "surface-dim": "#131313",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "outline": "#8d90a0",
+                        "on-secondary-container": "#c9aeff",
+                        "tertiary-fixed-dim": "#4cd6ff",
+                        "on-secondary-fixed-variant": "#5a00c6",
+                        "secondary-fixed-dim": "#d2bbff",
+                        "outline-variant": "#434655",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#4cd6ff",
+                        "secondary-container": "#6001d1",
+                        "on-surface": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "gutter": "32px",
+                        "stack-lg": "32px",
+                        "section-padding-mobile": "80px",
+                        "section-padding-desktop": "160px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Sora", "sans-serif"],
+                        "headline-md": ["Sora", "sans-serif"],
+                        "headline-xl": ["Sora", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- Header Section -->
+<header class="fixed top-0 w-full z-50 bg-surface/30 backdrop-blur-3xl border-b border-white/10 h-20 flex items-center">
+<nav class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full">
+<a class="font-headline-md text-headline-md font-bold text-on-surface tracking-tighter" href="#">Nexus Agency</a>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" href="#work">Work</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" href="#process">Process</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md" href="#about">About</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-full font-label-bold text-label-bold hover:opacity-80 transition-all duration-300 active:scale-95">
+                Get Started
+            </button>
+</nav>
+</header>
+<main class="relative overflow-hidden">
+<!-- Background Glows -->
+<div class="absolute top-0 left-0 w-[500px] h-[500px] glow-blue -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute top-[40%] right-0 w-[600px] h-[600px] glow-blue translate-x-1/3 opacity-30"></div>
+<!-- Hero Section -->
+<section class="pt-40 pb-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="space-y-stack-lg">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card border-white/10">
+<span class="text-primary material-symbols-outlined text-sm">rocket_launch</span>
+<span class="text-primary text-[14px] font-semibold tracking-wide uppercase">Professional Website Design &amp; SEO Agency</span>
+</div>
+<h1 class="font-display-lg text-4xl md:text-display-lg leading-tight tracking-tight">
+                        We Create <span class="text-gradient">Modern Websites</span> That Grow Your Business
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[540px]">
+                        We help businesses build premium websites, improve Google rankings, and generate more leads with SEO and digital marketing.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-full font-bold hover:opacity-90 transition-all shadow-lg shadow-primary-container/20">
+                            Get Started Today
+                        </button>
+<button class="px-8 py-4 rounded-full border border-white/20 glass-card hover:bg-white/5 transition-all">
+                            Free Consultation
+                        </button>
+</div>
+<div class="pt-8 space-y-4">
+<p class="font-semibold text-sm flex items-center gap-2">
+<span class="text-yellow-400">★★★★★</span> Trusted By Businesses Across India
+                        </p>
+<div class="grid grid-cols-2 gap-y-3">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> Premium Website Design
+                            </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> Mobile Responsive
+                            </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> SEO Friendly
+                            </div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> Fast Loading Speed
+                            </div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute inset-0 bg-primary/20 blur-[100px] rounded-full"></div>
+<div class="relative glass-card p-4 rounded-xl border-white/20 shadow-2xl overflow-hidden">
+<img alt="Nexus Agency Dashboard Preview" class="rounded-lg w-full h-auto grayscale-[0.2] hover:grayscale-0 transition-all duration-700" data-alt="A high-end, futuristic laptop mockup displaying a vibrant agency website dashboard with complex data visualizations and minimalist UI elements. The lighting is moody with neon blue accents reflecting off the sleek hardware. The background features a dark, professional workspace with subtle atmospheric smoke and a premium digital agency aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnzWrhaAdU6YIPVZM1Im3XfPRcX4FZWFg2P3_H3-PU20CyxcZb7kF6fUOU5ZDHCLUK2uzDmpS9XXKsouHr_qPTlTnT7BMryr2Ygqi55oYDO3WhVtUsml71GY6OL8AFPf97_Q4n_2w-Goy1QPRuScRzltKM4E3q-I6qG4wZE_A1PDzsAbE7vL2SF5BnnOIxqS0Jvfkbw0BL18PitaxwK9u23QE8kJEJo8Jz0XSChHeQDJ1iR1NkP_6I0gV1eVKIVdc564KMimcKne5u"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="services">
+<div class="text-center mb-20 space-y-4">
+<h2 class="font-headline-xl text-headline-xl">Our <span class="text-primary">Premium Services</span></h2>
+<div class="w-20 h-1.5 bg-primary-container mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Service Card 1 -->
+<div class="glass-card p-10 rounded-2xl group hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+<div class="absolute -right-10 -top-10 w-32 h-32 bg-primary/10 rounded-full group-hover:scale-150 transition-all duration-700"></div>
+<span class="material-symbols-outlined text-5xl text-primary mb-6">search_insights</span>
+<h3 class="font-headline-md text-headline-md mb-4">SEO Services</h3>
+<p class="text-on-surface-variant leading-relaxed">Dominate search results and drive organic traffic with our data-backed SEO strategies designed for performance.</p>
+<div class="mt-8 flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all">
+                        Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="glass-card p-10 rounded-2xl group hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+<span class="material-symbols-outlined text-5xl text-primary mb-6">web</span>
+<h3 class="font-headline-md text-headline-md mb-4">Website Design</h3>
+<p class="text-on-surface-variant leading-relaxed">Stunning, conversion-focused websites that capture your brand's essence and engage your target audience.</p>
+<div class="mt-8 flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all">
+                        Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="glass-card p-10 rounded-2xl group hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+<span class="material-symbols-outlined text-5xl text-primary mb-6">ads_click</span>
+<h3 class="font-headline-md text-headline-md mb-4">Google Ads</h3>
+<p class="text-on-surface-variant leading-relaxed">Maximize your ROI with precision-targeted PPC campaigns that put your message in front of active buyers.</p>
+<div class="mt-8 flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all">
+                        Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="glass-card p-10 rounded-2xl group hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+<span class="material-symbols-outlined text-5xl text-primary mb-6">share</span>
+<h3 class="font-headline-md text-headline-md mb-4">Social Media</h3>
+<p class="text-on-surface-variant leading-relaxed">Building authentic connections and brand loyalty across all social platforms through creative content.</p>
+<div class="mt-8 flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all">
+                        Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 5 -->
+<div class="glass-card p-10 rounded-2xl group hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+<span class="material-symbols-outlined text-5xl text-primary mb-6">terminal</span>
+<h3 class="font-headline-md text-headline-md mb-4">Development</h3>
+<p class="text-on-surface-variant leading-relaxed">Robust web applications and custom software solutions built with the latest high-performance stacks.</p>
+<div class="mt-8 flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all">
+                        Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 6 -->
+<div class="glass-card p-10 rounded-2xl group hover:border-primary/50 transition-all duration-500 relative overflow-hidden">
+<span class="material-symbols-outlined text-5xl text-primary mb-6">palette</span>
+<h3 class="font-headline-md text-headline-md mb-4">Branding</h3>
+<p class="text-on-surface-variant leading-relaxed">Strategic brand identities that tell your story and set you apart from the competition in a crowded market.</p>
+<div class="mt-8 flex items-center gap-2 text-primary font-semibold group-hover:gap-4 transition-all">
+                        Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="bg-surface-container py-24">
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto grid grid-cols-2 lg:grid-cols-4 gap-gutter text-center">
+<div class="space-y-2">
+<h4 class="text-5xl font-bold text-primary">120+</h4>
+<p class="text-on-surface-variant font-label-bold">Projects Done</p>
+</div>
+<div class="space-y-2">
+<h4 class="text-5xl font-bold text-primary">95%</h4>
+<p class="text-on-surface-variant font-label-bold">Satisfaction</p>
+</div>
+<div class="space-y-2">
+<h4 class="text-5xl font-bold text-primary">50+</h4>
+<p class="text-on-surface-variant font-label-bold">Active Clients</p>
+</div>
+<div class="space-y-2">
+<h4 class="text-5xl font-bold text-primary">5+</h4>
+<p class="text-on-surface-variant font-label-bold">Years Exp</p>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="space-y-stack-lg">
+<h2 class="font-headline-xl text-headline-xl">Why Choose <span class="text-gradient">Nexus Agency</span>?</h2>
+<p class="text-on-surface-variant text-lg">We don't just build websites; we build growth engines. Our multidisciplinary team combines aesthetics with technical SEO mastery to deliver results that impact your bottom line.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">draw</span>
+<div>
+<h5 class="font-bold mb-1">Premium Design</h5>
+<p class="text-sm text-on-surface-variant">Pixel-perfect modern aesthetics.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">speed</span>
+<div>
+<h5 class="font-bold mb-1">Fast Performance</h5>
+<p class="text-sm text-on-surface-variant">Lightning quick load times.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">monitoring</span>
+<div>
+<h5 class="font-bold mb-1">SEO Optimized</h5>
+<p class="text-sm text-on-surface-variant">Built for Google visibility.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">support_agent</span>
+<div>
+<h5 class="font-bold mb-1">Fast Support</h5>
+<p class="text-sm text-on-surface-variant">Dedicated account managers.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative flex justify-center">
+<div class="absolute inset-0 glow-blue opacity-40"></div>
+<img alt="Team Collaboration" class="rounded-3xl relative z-10 w-full max-w-md grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl" data-alt="A professional team of diverse digital experts collaborating in a high-tech, dark-themed studio space. Soft blue lighting illuminates the workspace, highlighting large monitors with code and design wireframes. The atmosphere is focused and innovative, capturing the essence of a modern, premium digital agency where strategy meets creative excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlSulTtjTfBfpKWsLVj6AZF9_d-ifFRuhJ2cdlFFKDprslXARDg9KVY1nWajKum00G1Pue3yymxZILkHGmXDkEX1ACWWsUPdjR1Jm0G1IhorfLY0sZwy5GVzspP2irmMduEukeIcJIazWhyetHBMpYmtxIuN3K--thYfpufkBhM2c9UrWk8E2Y--1FAPZ00aKj9yge_qU3wS4kHgCvRnY3XBnGe9n_ujjHheGdaua6QanqbthiQDytZKmDb1o4Pg2MhaU1QrRgxwpB"/>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="process">
+<div class="text-center mb-20">
+<h2 class="font-headline-xl text-headline-xl mb-4">Our Working <span class="text-primary">Process</span></h2>
+<p class="text-on-surface-variant">A proven roadmap to digital success</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+<!-- Connector Line -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+<div class="text-center relative z-10 group">
+<div class="w-16 h-16 rounded-full glass-card border-primary/40 flex items-center justify-center mx-auto mb-6 text-2xl font-bold group-hover:bg-primary group-hover:text-on-primary transition-all duration-500">01</div>
+<h3 class="font-bold text-xl mb-2">Research</h3>
+<p class="text-sm text-on-surface-variant">Market analysis and user intent discovery.</p>
+</div>
+<div class="text-center relative z-10 group">
+<div class="w-16 h-16 rounded-full glass-card border-primary/40 flex items-center justify-center mx-auto mb-6 text-2xl font-bold group-hover:bg-primary group-hover:text-on-primary transition-all duration-500">02</div>
+<h3 class="font-bold text-xl mb-2">Design</h3>
+<p class="text-sm text-on-surface-variant">Creating intuitive, pixel-perfect interfaces.</p>
+</div>
+<div class="text-center relative z-10 group">
+<div class="w-16 h-16 rounded-full glass-card border-primary/40 flex items-center justify-center mx-auto mb-6 text-2xl font-bold group-hover:bg-primary group-hover:text-on-primary transition-all duration-500">03</div>
+<h3 class="font-bold text-xl mb-2">Development</h3>
+<p class="text-sm text-on-surface-variant">Turning concepts into high-performance code.</p>
+</div>
+<div class="text-center relative z-10 group">
+<div class="w-16 h-16 rounded-full glass-card border-primary/40 flex items-center justify-center mx-auto mb-6 text-2xl font-bold group-hover:bg-primary group-hover:text-on-primary transition-all duration-500">04</div>
+<h3 class="font-bold text-xl mb-2">Growth</h3>
+<p class="text-sm text-on-surface-variant">Continuous SEO optimization and scaling.</p>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-section-padding-desktop bg-surface-container-low" id="work">
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="font-headline-xl text-headline-xl mb-4">Featured <span class="text-gradient">Projects</span></h2>
+<p class="text-on-surface-variant">Selected works that showcase our commitment to excellence.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:underline transition-all">View All Projects <span class="material-symbols-outlined">north_east</span></button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/5] glass-card">
+<img alt="Business Website Project" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000" data-alt="A clean, minimalist business website interface displayed on a tablet. The design features high-end typography, plenty of negative space, and professional corporate imagery. The color palette is composed of soft greys, pure whites, and striking primary blue accents. The scene is lit with soft, diffused morning light in a modern architectural setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCALqa6I8smSje7u9gnItXhAca1LirSzzWARh8d_fOHaXAo90Mm0Ych46K56SYilA8zU2BktwoL3O830EB6irkvgCvj47Mj0PtnCCRlY7nCbvQ867hmlhkFGXWyOYNvv6SIEgeUKM2TtTDYBY5d1v43pU3gJxgJqSkyEO2e6JmrZ8PxjkPs2mbRgqzzRigeb2LS2SP5kNYamaZyGg2ZKcgCNEf873oZDanj5tTviiNQhmizvU0-zAsWR_xa7PeeLPAMTFozW5-zo9PR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+<p class="text-primary font-bold text-sm mb-2 uppercase tracking-widest">Web Design</p>
+<h4 class="text-2xl font-bold">Elite Corporate Portal</h4>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/5] glass-card">
+<img alt="SEO Project" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000" data-alt="A data-heavy SEO dashboard shown on a sleek curved monitor. Colorful analytics charts and traffic growth indicators are glowing vibrantly against the dark background. The interface looks complex yet intuitive, representing high-performance digital marketing results. The background environment is a dimly lit, high-tech command center with reflective surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8_TgLZUwa8aFBxwaMlElr1UyGKjYjDsBlXmGzymb4C20-hJnlMlZhxHtNdJVd7_fLG8RlmCyf0XLkevlkHE-FOfHMGB3BeyxWdsX95FqWvap_5tleEnhXx5H81TLG5wvUoknMzNki9NxGwMEmDNt-iV02xmPEyQktE8q5szB483lpueHUDCBs8UABp60BNCN0IQUpxIRzpsEREYorebPTpcndxd1AN4tYjddyVadw1Xs4JLiBFFrQx9sJaMr7WJQV3hQdbyS81xBX"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+<p class="text-primary font-bold text-sm mb-2 uppercase tracking-widest">SEO Marketing</p>
+<h4 class="text-2xl font-bold">Growth Metrics SaaS</h4>
+</div>
+</div>
+<div class="group relative rounded-2xl overflow-hidden aspect-[4/5] glass-card">
+<img alt="Landing Page Design" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000" data-alt="A vibrant and modern landing page design for a mobile app, featuring liquid-style gradients and 3D floating elements. The interface is highly interactive and visually stimulating, presented on multiple mobile device mockups floating in a clean, dark digital space. Lighting is cinematic with neon purple and cyan highlights catching the edges of the screens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9fam0etwjGNkRF2fI6EBik86j5LgtM-rm6G766e9q7CGa6IbpG7DLBpq_JWHwhVfqXiv5DK139RtIGL-AyoJY3B-UIt27sAAxjfRLtdpFsY_xZaNoHFbi96RAtOvx3Q4z2n1tiIEf3KXpyBeuDipRjjHSTmdsTbLSQOdpZELJfCKw34fMM4IxohIks9m33iM_8iBhrEhMlaIhU4OszPmKrGGFd5xcxICvPsMFAULOAVT_Xz8EfiEKjcLHfhDLlucy0_l9HxHYOjuJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+<p class="text-primary font-bold text-sm mb-2 uppercase tracking-widest">UX/UI Design</p>
+<h4 class="text-2xl font-bold">Neo-Mobile Interface</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-xl text-headline-xl">What <span class="text-primary">Clients Say</span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-card p-8 rounded-2xl relative">
+<div class="absolute -top-6 left-8 w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white">format_quote</span>
+</div>
+<p class="text-on-surface-variant italic mb-8 leading-relaxed">"Nexus transformed our online presence. Our traffic has increased by 150% within just 6 months of their SEO strategy implementation."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high"></div>
+<div>
+<p class="font-bold">Rahul Patel</p>
+<p class="text-xs text-primary uppercase tracking-widest">CEO, TechNova</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-8 rounded-2xl relative">
+<div class="absolute -top-6 left-8 w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white">format_quote</span>
+</div>
+<p class="text-on-surface-variant italic mb-8 leading-relaxed">"The web design team is phenomenal. They understood our brand vision and delivered a website that is both beautiful and high-performing."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high"></div>
+<div>
+<p class="font-bold">Priya Shah</p>
+<p class="text-xs text-primary uppercase tracking-widest">Founder, Bloom Agency</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-8 rounded-2xl relative">
+<div class="absolute -top-6 left-8 w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white">format_quote</span>
+</div>
+<p class="text-on-surface-variant italic mb-8 leading-relaxed">"Excellent communication and result-driven approach. Our Google Ads campaign ROI has never been better. Highly recommended!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high"></div>
+<div>
+<p class="font-bold">Amit Verma</p>
+<p class="text-xs text-primary uppercase tracking-widest">Marketing Head, Solaris</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding-desktop bg-surface" id="contact">
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="glass-card rounded-[40px] overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+<div class="p-12 md:p-20 space-y-10 bg-primary-container text-white">
+<h2 class="text-4xl md:text-5xl font-bold leading-tight">Start Your Project <br/>Today</h2>
+<p class="text-primary-fixed/80 text-lg">Ready to take your digital presence to the next level? Fill out the form and our experts will get back to you within 24 hours.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined p-3 bg-white/10 rounded-full">mail</span>
+<p class="text-lg">hello@nexusagency.com</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined p-3 bg-white/10 rounded-full">call</span>
+<p class="text-lg">+91 98765 43210</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined p-3 bg-white/10 rounded-full">location_on</span>
+<p class="text-lg">Cyber Hub, Gurugram, India</p>
+</div>
+</div>
+</div>
+<div class="p-12 md:p-20">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold uppercase tracking-wider">Full Name</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl p-4 focus:ring-2 focus:ring-primary" placeholder="Enter your name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold uppercase tracking-wider">Phone</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl p-4 focus:ring-2 focus:ring-primary" placeholder="+91" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold uppercase tracking-wider">Email Address</label>
+<input class="w-full bg-surface-container-high border-none rounded-xl p-4 focus:ring-2 focus:ring-primary" placeholder="name@company.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold uppercase tracking-wider">Service Required</label>
+<select class="w-full bg-surface-container-high border-none rounded-xl p-4 focus:ring-2 focus:ring-primary">
+<option>SEO Services</option>
+<option>Website Design</option>
+<option>Google Ads</option>
+<option>Full Digital Growth</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold uppercase tracking-wider">Message</label>
+<textarea class="w-full bg-surface-container-high border-none rounded-xl p-4 focus:ring-2 focus:ring-primary" placeholder="Tell us about your goals..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-bold rounded-xl hover:shadow-xl hover:shadow-primary/20 transition-all">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="w-full pt-section-padding-desktop pb-stack-lg bg-surface border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-gutter max-w-container-max mx-auto mb-20">
+<div class="space-y-6">
+<a class="font-headline-md text-headline-md font-bold text-on-surface" href="#">Nexus Agency</a>
+<p class="text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                    Elevating brands through high-performance digital experiences and strategic growth marketing.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<h5 class="font-bold text-xl">Quick Links</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Case Studies</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">SEO Strategy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Web Design</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="font-bold text-xl">Services</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">E-commerce Design</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Local SEO</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Content Marketing</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">PPC Management</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="font-bold text-xl">Newsletter</h5>
+<p class="text-on-surface-variant">Stay updated with our latest digital trends and insights.</p>
+<div class="flex gap-2">
+<input class="bg-surface-container border-none rounded-lg p-3 text-sm focus:ring-1 focus:ring-primary flex-grow" placeholder="Email" type="email"/>
+<button class="bg-primary text-on-primary p-3 rounded-lg material-symbols-outlined">send</button>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant text-sm">
+<p>© 2024 Nexus Digital Agency. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-all" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
